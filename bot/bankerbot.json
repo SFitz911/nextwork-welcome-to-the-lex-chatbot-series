@@ -1,0 +1,31 @@
+{
+  "name": "BankerBot",
+  "locale": "en_US",
+  "idleSessionTTLInSeconds": 300,
+  "nluConfidenceThreshold": 0.4,
+  "slotTypes": {},
+  "intents": {
+    "WelcomeIntent": {
+      "utterances": [
+        "Hi",
+        "Hello",
+        "I need help",
+        "Can you help me?",
+        "Good morning",
+        "Hey there",
+        "Hi BankerBot"
+      ],
+      "closingResponse": [
+        "Hi! I'm BB, the Banking Bot. How can I help you today?",
+        "Hey there, I'm BankerBot! I can check your balance or move money. What do you need?",
+        "Hello! BankerBot here. Ask me about your account balance or a transfer."
+      ]
+    },
+    "FallbackIntent": {
+      "closingResponse": [
+        "Sorry, I am having trouble understanding. Can you describe what you'd like to do in a few words? I can help you find your account balance, transfer funds and make a payment.",
+        "Hmm, I didn't catch that. Try something like 'check my balance' or 'transfer money'."
+      ]
+    }
+  }
+}

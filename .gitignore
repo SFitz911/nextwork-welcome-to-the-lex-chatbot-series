@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+*.log
+.DS_Store
+*.pem
+*.key
+terraform.tfstate*
+.terraform/

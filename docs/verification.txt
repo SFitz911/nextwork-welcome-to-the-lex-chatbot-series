@@ -1,0 +1,9 @@
+$ python3 demo.py
+
+'Hello'                      -> intent=WelcomeIntent   confidence=1.00  reply: Hi! I'm BB, the Banking Bot. How can I help you today?
+'hey there can you help'     -> intent=WelcomeIntent   confidence=0.67  reply: Hello! BankerBot here. Ask me about your account balance or a transfer.
+'good mornin'                -> intent=FallbackIntent  confidence=0.50  reply: Sorry, I am having trouble understanding. Can you describe what you'd like to do in a few words? I can help you find your account balance, transfer funds and make a payment.
+'order me a pizza'           -> intent=FallbackIntent  confidence=0.25  reply: Hmm, I didn't catch that. Try something like 'check my balance' or 'transfer money'.
+PASS: greeting recognised, unrelated request falls back
+
+[exit code 0]
